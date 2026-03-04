@@ -1,2 +1,3 @@
-# INDIAN-CRICKET-PLAYER
-A website about indian cricket team players
+live kink
+
+https://chandrasekar19-h.github.io/INDIAN-CRICKET-PLAYER/
